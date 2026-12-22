@@ -29,7 +29,7 @@ path = "battle"
 enabled = true
 
 [[ballsdex.packages]]
-location = "git+https://github.com/flaree/ballsdex-crafting@v0.0.2"
+location = "git+https://github.com/Mitoooooooopo/Crafting-package-BD@0.3.1"
 path = "crafting"
 enabled = true
 
