@@ -29,11 +29,16 @@ path = "battle"
 enabled = true
 
 [[ballsdex.packages]]
-location = "git+https://github.com/Mitoooooooopo/Crafting-package-BD@0.3.1"
+location = "git+https://github.com/flaree/ballsdex-crafting@v0.0.2"
 path = "crafting"
 enabled = true
 
 [[ballsdex.packages]]
 location = "git+https://github.com/cewlgruyere/SpecialBonuses@v1.0.0"
 path = "SpecialBonuses"
+enabled = true
+
+[[ballsdex.packages]]
+location = "git+https://github.com/Caylies/DexScript@v0.5.1"
+path = "dexscript"
 enabled = true
